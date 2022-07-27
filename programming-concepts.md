@@ -8,3 +8,7 @@ Generally, there are two categories of situations when you need to throw a runti
 Passing invalid parameter values - This is the most common cause of runtime exceptions. Most parameter validation exceptions should be runtime exceptions. Java provides several subclasses to signal these specific problems.
 Calling methods in a wrong sequence - This is another common cause. When certain methods cannot be called until a class finishes initialization or some other preparatory steps, calls at the wrong time should cause runtime exceptions.
 
+## How volatile keyword works 
+## How internally atomicInteger is implemented
+## How internally synchronised keyword works
+
