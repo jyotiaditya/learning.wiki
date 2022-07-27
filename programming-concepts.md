@@ -1,4 +1,4 @@
-# When to throw runTime Exception and when to throw CheckedException
+## When to throw runTime Exception and when to throw CheckedException
 https://stackoverflow.com/questions/27538706/when-to-throw-runtime-exception
 they signal programming problems that can be fixed only by changing code, as opposed to changing the environment in which the program runs.
 hen you detect an error with the way your class or method is used, throw a runtime exception.
