@@ -19,7 +19,7 @@ https://www.baeldung.com/java-mutex
 ## Functional Programming
 #### What is functional programming and what are benefits of it ?
 
-##Kafka 
+## Kafka 
 #### How to handle message ordering and duplicate message in Kafka
 
 
