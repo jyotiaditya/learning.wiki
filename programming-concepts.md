@@ -9,11 +9,15 @@ Passing invalid parameter values - This is the most common cause of runtime
 exceptions. Most parameter validation exceptions should be runtime exceptions. Java provides several subclasses to signal these specific problems.
 Calling methods in a wrong sequence - This is another common cause. When certain methods cannot be called until a class finishes initialisation or some other preparatory steps, calls at the wrong time should cause runtime exceptions.
 
+##Concurrency
 ##### How volatile keyword works 
 https://www.baeldung.com/java-volatile
-
 #### How internally atomicInteger is implemented
 #### How internally synchronised keyword works
+#### Explain Semaphore and Mutex usecase with example
+https://www.baeldung.com/java-mutex
+## Functional Programming
 #### What is functional programming and what are benefits of it ?
+
 
 
