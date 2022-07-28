@@ -14,4 +14,6 @@ https://www.baeldung.com/java-volatile
 
 #### How internally atomicInteger is implemented
 #### How internally synchronised keyword works
+#### What is functional programming and what are benefits of it ?
+
 
